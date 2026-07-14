@@ -1,7 +1,7 @@
-<script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-</script>
-
 <template>
-  <HelloWorld />
+  <GameBoard />
 </template>
+
+<script setup lang="ts">
+import GameBoard from './components/GameBoard.vue'
+</script>
